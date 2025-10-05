@@ -1,0 +1,138 @@
+<div class="bg-light pt-5"> 
+<div class="row"> 
+<div class="col-md-6 ps-5">
+<img src="mom1.png" class="w-75 h-75">
+ </div>
+ <div class="col-md-6 pt-5">
+ <p class="fw-bold text-black"> Full Name:- Dr.Prabhpreet Kaur</p>
+ <p class="fw-bold text-black"> Date of Birth:- 17-04-1985</p>
+ <p class="fw-bold text-black"> Father's Name:-Mr.Gursewak Singh Walia</p>
+  <p class="fw-bold text-black">Mailing Address:- Assistant Professor,<br>Computer Engineering & Technology ,<br> Guru Nanak Dev University, <br> Amritsar, Punjab, Pin Code:- 143005</p>
+  <p class="fw-bold text-black">Mobile:- 9872874860</p>
+<p class="fw-bold text-black">Email Address:- prabpreet.cst@gndu.ac.in</p>
+ <p class="fw-bold text-black"> Permanent Address:- House No.4, <br>Mohindra Colony,<br> Near Rani Ka  Bagh, <br> Amritsar,Punjab </p>
+ <p class="fw-bold text-black">Marital Status:- Married</p>
+ <p class="fw-bold text-black"> Nationality :- Indian</p>
+ <p class="fw-bold text-black">State of Domicile :- Punjab</p>
+ <p class="fw-bold text-black">Categarory :- General </p>
+ <p class="fw-bold text-black">Current Employer:- Guru Nanak Dev University,Punjab</p>
+ </div>
+</div>
+<!-- ...D:\Hard Drive Data\Desktop\Web design\bootstrap\css\bootstrap.min.css...-->
+</div>
+<!-- home ends -->
+<div class="bg-body-secondary">
+<h1 class="fw-bold text-secondary"> Resume</h1>
+ <h2 class="text-secondary fw-bold">  Personal Information</h2> 
+<h3 class="fw-bold text-secondary text-center">Dr. Prabhpreet Kaur</h3>
+<p class="text-secondary fw-bold text-center"> Assistant Professor</p>
+<p class="text-secondary  text-center"> Department of Computer Engineering & Technology</p>
+<p class="text-secondary  text-center">Guru Nanak Dev University, Amritsar, Punjab- 143005 </p>
+<p class="text-secondary text-center">Mobile:- 9872874860</p>
+<div class="row">
+  <div class="col-md-6">
+ <h4 class="text-secondary fw-bold text-center text-decoration-underline  pt-5"> Personal Details</h4>  
+ <p class="fw-bold text-black text-center pt-3"> Full Name:- Dr.Prabhpreet Kaur</p>
+ <p class="fw-bold text-black text-center"> Date of Birth:- 17-04-1985</p>
+ <p class="fw-bold text-black text-center"> Father's Name:-Mr.Gursewak Singh Walia</p>
+  <p class="fw-bold text-black text-center">Mailing Address:- Assistant Professor,Computer Engineering & Technology ,<br> Guru Nanak Dev University, <br> Amritsar, Punjab, Pin Code:- 143005</p>
+  <p class="fw-bold text-black text-center">Mobile:- 9872874860</p>
+<p class="fw-bold text-black text-center">Email Address:- prabpreet.cst@gndu.ac.in</p>
+ <p class="fw-bold text-black text-center"> Permanent Address:- House No.4, Mohindra Colony,<br> Near Rani Ka  Bagh, <br> Amritsar,Punjab </p>
+ <p class="fw-bold text-black text-center">Marital Status:- Married</p>
+ <p class="fw-bold text-black text-center"> Nationality :- Indian</p>
+ <p class="fw-bold text-black text-center">State of Domicile :- Punjab</p>
+ <p class="fw-bold text-black text-center">Categarory :- General </p>
+ <p class="fw-bold text-black text-center">Current Employer:- Guru Nanak Dev University,Punjab</p> 
+  </div>
+<div class="col-md-6"> 
+ <h4 class="text-secondary fw-bold text-center text-decoration-underline  pt-5"> Family</h4>
+ <p class="fw-bold text-center text-black pt-3"> Spouse :- Mr. Vikramjit Singh </p> 
+ <p class="fw-bold text-center text-black">Businessman,Hotel Owner,Amritsar,Punjab </p> 
+ <p class="fw-bold text-center text-black"> Hotel Lawrence,Lawrence Road,Amritsar,Punjab </p> 
+ <p class="fw-bold text-black text-center">Education:-</p> 
+ <p class="fw-bold text-black text-center">Ph.D(Computer Science)</p>
+ <p class="fw-bold text-black text-center">M.Tech(CSE)</p>  
+ <p class="fw-bold text-black text-center">B.Tech(CSE)</p> 
+ <p class="fw-bold text-black text-center">Children:-</p> 
+ <p class="fw-bold text-black text-center">Uday Singh Tulsi (Kg)</p> 
+ <p class="fw-bold text-black text-center">Enayat Tulsi (Grade 7)</p> 
+</div>
+</div>
+<div >
+  <h2 class="text-secondary pb- fw-bold "> Awards and Honours</h2>
+  <table class="table ">
+  <thead>
+    <tr>
+      <th scope="col">Honours/Awards Name</th>
+      <th scope="col">Honorary</th>
+      <th scope="col">Awarded By</th>
+      <th scope="col">Year</th>
+       <th scope="col">Award Type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Best Teacher Award- Computer Engineering</th>
+      <td>Dr. Sarvepalli RadhaKrishan Award </td>
+      <td>Center for Professional Advancement</td>
+      <td>2021</td>
+      <td>National</td>
+    </tr>
+    <tr>
+      <th scope="row">Guest of Honors</th>
+      <td>Indian Press Council</td>
+      <td>Indian Press Council</td>
+      <td> 2010</td>
+      <td>----</td>
+    </tr>
+    <tr >
+      <th scope="row">Gold Medalist</th>
+      <td>M.Tech</td>
+      <td>Punjab Technical University</td>
+      <td>2009</td>
+      <td>----</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<div >
+  <h2 class="text-secondary pb-3 fw-bold"> Educational Qualification</h2>
+  <table class="table ">
+  <thead>
+    <tr>
+      <th scope="col">Degree</th>
+      <th scope="col">Name of College/University</th>
+      <th scope="col">Subject</th>
+      <th scope="col">Percentage</th>
+       <th scope="col">Year of Passing</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Ph.D</th>
+      <td>Guru Nanak Dev UNiversity </td>
+      <td>----</td>
+      <td>----</td>
+      <td>2020</td>
+    </tr>
+    <tr>
+      <th scope="row">M.tech Cse</th>
+      <td>Guru Nanak Dev Engineering College</td>
+      <td>----</td>
+      <td>---- </td>
+      <td>2000</td>
+    </tr>
+    <tr>
+      <th scope="row">B.tech Cse</th>
+      <td>Adesh Institute Of Engineering and Technology</td>
+      <td>----</td>
+      <td>----</td>
+      <td>2004</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
